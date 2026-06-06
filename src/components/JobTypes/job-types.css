@@ -1,0 +1,23 @@
+.job-types__list {
+  margin-bottom: 2rem;
+}
+
+.job-types__list h4 {
+  margin-bottom: 0.7rem;
+  font-size: 15px;
+}
+
+.job-type {
+  cursor: pointer !important;
+  color: rgb(203 213 225);
+  transition: all 0.2s ease;
+  margin-bottom: 0.5rem;
+}
+
+.job-type label {
+  cursor: pointer;
+}
+
+.job-type:hover {
+  color: #fff;
+}

@@ -1,0 +1,88 @@
+.job-card {
+  border: 1px solid rgb(51 65 85);
+  padding: 1.4rem;
+  border-radius: 0.8rem;
+  min-width: 280px;
+  background-color: rgb(30 41 59);
+}
+
+.job-name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.job-name__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.job-avatar {
+  background: red;
+  padding: 0.8rem;
+  border-radius: 100%;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.company-title {
+  color: rgb(148 163 184);
+  font-size: 14px;
+  margin-top: 0.3rem;
+  font-weight: 400;
+}
+
+.like-btn {
+  background: 0;
+  border: 0;
+  outline: 0;
+  font-size: 18px;
+  align-self: baseline;
+  color: rgb(148 163 184);
+  margin-top: 0.4rem;
+  cursor: pointer;
+}
+
+.job-location,
+.job-salary {
+  color: rgb(203 213 225);
+  margin-bottom: 0.6rem;
+  font-size: 15px;
+}
+
+.job-details hr {
+  border: 0;
+  border-bottom: 1px solid rgb(51 65 85);
+  margin: 1rem 0;
+}
+
+.job-requirements {
+  display: flex;
+  font-size: 12px;
+  justify-content: space-between;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.work-type {
+  font-weight: 500;
+  color: rgb(147 197 253);
+  background: #1e3a8a4d;
+  padding: 0.2rem 0.7rem;
+  border-radius: 1rem;
+}
+
+.job-level {
+  color: rgb(203 213 225);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.posted-date {
+  color: rgb(100 116 139);
+}

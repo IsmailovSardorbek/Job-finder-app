@@ -1,0 +1,156 @@
+.job-details__box {
+  border: 1px solid rgb(51 65 85);
+  border-radius: 1rem;
+  margin-top: 1.5rem;
+  background: rgb(30 41 59);
+}
+
+.job-details__header {
+  border-bottom: 1px solid rgb(51 65 85);
+  padding: 2rem;
+}
+
+.job-description {
+  padding: 2rem;
+}
+
+.avatar {
+  font-size: 32px;
+  background: rgb(59 130 246);
+  padding: 1.3rem 1.3rem;
+  border-radius: 10px;
+  width: max-content;
+}
+
+.job-header__top {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.3rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.company-name {
+  color: rgb(96 165 250);
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.job-summary {
+  flex: 2.5;
+}
+
+.job-summary .job-salary {
+  margin-bottom: 0;
+}
+
+.summary-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.job-city,
+.job-salary,
+.job-posted__date {
+  color: rgb(203 213 225);
+  font-size: 15px;
+}
+.job-actions {
+  flex: 1;
+  display: grid;
+}
+
+.job-actions button {
+  cursor: pointer;
+  font-size: 1.1rem;
+  border-radius: 12px;
+}
+
+.apply-btn {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding: 0.8rem 0;
+  background: rgb(37 99 235);
+  color: #fff;
+  transition: all 0.2s ease;
+  margin-bottom: 0.5rem;
+}
+
+.apply-btn:hover {
+  background: rgb(29 78 216);
+}
+
+.actions-bottom {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.actions-bottom button {
+  border: 1px solid rgb(51 65 85);
+  background: 0;
+  color: rgb(203 213 225);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.save-btn {
+  flex: 2;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  pointer-events: none;
+}
+
+.share-btn {
+  padding: 0.8rem;
+}
+
+.type {
+  width: max-content;
+}
+
+.work-types {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.type {
+  color: rgb(147 197 253);
+  background: #1e3a8a4d;
+  font-size: 14px;
+  padding: 0.3rem 0.8rem;
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 500;
+}
+
+.level {
+  color: rgb(203 213 225);
+}
+
+.description-title,
+.requirements-title {
+  margin-bottom: 1rem;
+  font-size: 21px;
+}
+
+.description-text {
+  line-height: 1.6;
+  color: rgb(203 213 225);
+  font-size: 17px;
+  margin-bottom: 1.5rem;
+}
+
+.requirements-title {
+  margin-top: 2rem;
+}

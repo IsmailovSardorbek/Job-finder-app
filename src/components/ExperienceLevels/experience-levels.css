@@ -1,0 +1,15 @@
+.experiences-list {
+  margin-bottom: 2rem;
+}
+
+.experiences-list h4 {
+  margin-bottom: 0.7rem;
+  font-size: 15px;
+}
+
+.exp-level {
+  cursor: pointer !important;
+  color: rgb(203 213 225);
+  transition: all 0.2s ease;
+  margin-bottom: 0.5rem;
+}

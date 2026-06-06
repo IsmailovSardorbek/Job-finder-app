@@ -1,0 +1,13 @@
+.empty-msg-box {
+  border: 1px solid rgb(51 65 85);
+  border-radius: 14px;
+  margin: 2rem auto;
+  max-width: 750px;
+  padding: 8rem;
+  text-align: center;
+  background-color: rgb(30 41 59);
+}
+
+.empty-msg-box p {
+  color: rgb(148 163 184);
+}
