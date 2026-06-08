@@ -1,10 +1,14 @@
-import { useState } from 'react'
+import { useContext, useState } from 'react'
 import ExperienceLevels from '../ExperienceLevels/ExperienceLevels'
 import JobTypes from '../JobTypes/JobTypes'
+import Context from '../../context'
 import './filters-panel.css'
 
 export default function FiltersPanel() {
-  const [rangeValue, setRangeValue] = useState(0)
+  const { rangeValue, setRangeValue, filterByLocation, filterBySalary } =
+    useContext(Context)
+
+  const [locationValue, setLocationValue] = useState('')
 
   return (
     <div className='filters-panel'>
@@ -20,13 +24,20 @@ export default function FiltersPanel() {
           name='location'
           placeholder='e.g. New York, Remote'
           className='location-input'
+          value={locationValue}
+          onChange={(e) => {
+            setLocationValue(e.target.value)
+            filterByLocation(e.target.value)
+          }}
         />
       </div>
 
       <div className='salary-search__form'>
         <div className='salary-heading'>
           <h5>Minimum Salary</h5>
-          <div className='salary-amount'>${rangeValue}k+</div>
+          <div className='salary-amount'>
+            {rangeValue === 0 ? 'Any' : `$${rangeValue}k+`}
+          </div>
         </div>
 
         <input
@@ -36,7 +47,10 @@ export default function FiltersPanel() {
           step={10}
           value={rangeValue}
           className='range-input'
-          onChange={(e) => setRangeValue(e.target.value)}
+          onChange={(e) => {
+            setRangeValue(e.target.value)
+            filterBySalary(rangeValue)
+          }}
         />
 
         <div className='salary-range'>

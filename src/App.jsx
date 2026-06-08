@@ -9,6 +9,8 @@ import useLocalStorage from './hooks/useLocalStorage'
 import { jobsList } from './data/jobsList'
 
 function App() {
+  const [jobs, setJobs] = useState(jobsList)
+
   const [favoriteJobs, setFavoriteJobs] = useLocalStorage('favoriteJobs', [])
 
   useEffect(() => {
@@ -19,7 +21,7 @@ function App() {
     event.preventDefault()
     event.stopPropagation()
 
-    const job = jobsList.find((j) => j.id === id)
+    const job = jobs.find((j) => j.id === id)
 
     setFavoriteJobs((prev) =>
       prev.some((j) => j.id === job.id)
@@ -28,9 +30,38 @@ function App() {
     )
   }
 
+  const [rangeValue, setRangeValue] = useState(0)
+
+  const [filteredJobsList, setFilteredJobsList] = useState(jobsList)
+
+  const filterByLocation = (locationName) => {
+    setFilteredJobsList(
+      jobs.filter((job) =>
+        job.city.toLowerCase().includes(locationName.toLowerCase()),
+      ),
+    )
+  }
+
+  const filterBySalary = (salaryValue) => {
+    setFilteredJobsList(
+      jobs.filter(
+        (job) => salaryValue >= job.minSalary && salaryValue <= job.maxSalary,
+      ),
+    )
+  }
   return (
     <>
-      <Context.Provider value={{ favoriteJobs, addToFavorites }}>
+      <Context.Provider
+        value={{
+          favoriteJobs,
+          addToFavorites,
+          rangeValue,
+          setRangeValue,
+          filteredJobsList,
+          filterByLocation,
+          filterBySalary,
+        }}
+      >
         <Navbar />
         <Routes>
           <Route path='/' element={<Home />} />

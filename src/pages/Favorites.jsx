@@ -17,10 +17,13 @@ export default function Favorites() {
             <div className='favs-icon'>
               <FontAwesomeIcon icon={faHeart} fontSize={22} />
             </div>
-            <>
+            <div className='header-text'>
               <h1>Saved Jobs</h1>
-              <p>{favoriteJobs.length} jobs saved</p>
-            </>
+              <p>
+                {favoriteJobs.length} job{favoriteJobs.length === 1 ? '' : 's'}{' '}
+                saved
+              </p>
+            </div>
           </div>
           {favoriteJobs.length > 0 ? <FavoriteJobsList /> : <EmptyMessage />}
         </div>

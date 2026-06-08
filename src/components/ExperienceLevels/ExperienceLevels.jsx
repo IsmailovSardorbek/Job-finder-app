@@ -8,9 +8,9 @@ export default function ExperienceLevels() {
       {experienceLevels.map((exp) => {
         return (
           <li className='exp-level' key={exp}>
-            <input type='checkbox' />
+            <input type='checkbox' name={exp} id={exp} />
             &nbsp;
-            <label htmlFor=''>{exp}</label>
+            <label htmlFor={exp}>{exp}</label>
           </li>
         )
       })}

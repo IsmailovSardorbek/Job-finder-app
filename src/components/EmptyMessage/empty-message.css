@@ -11,3 +11,7 @@
 .empty-msg-box p {
   color: rgb(148 163 184);
 }
+
+.empty-msg-box h3 {
+  margin-bottom: 1rem;
+}
